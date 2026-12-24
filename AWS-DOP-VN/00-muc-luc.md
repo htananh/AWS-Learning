@@ -1,0 +1,253 @@
+# AWS DevOps Engineer Professional (DOP-C02) – Ghi chú tiếng Việt
+
+> Khóa của Stéphane Maarek. Slide PDF v27.
+> Mỗi slide: ảnh tiếng Anh, 🎙️ Theo bài giảng (ý của thầy), ➕ Bổ sung (phần thêm, không có trong video).
+Tổng: 7 chương, 547 slide.
+
+
+## [Chương 3 – Domain 1: SDLC Automation (Tự động hóa vòng đời phát triển phần mềm)](03-sdlc-automation.md) — 89 slide
+- Bài: [DVA] Introduction to CICD in AWS
+- Bài: [DVA] CodeCommit - Overview
+- Bài: [Important] AWS Console UI Update
+- Bài: [DVA] CodeCommit - Hands On Part 1
+- Bài: [DVA] CodeCommit - Hands On Part 2
+- Bài: CodeCommit - Advanced
+- Bài: [DVA] CodePipeline - Overview
+- Bài: [DVA] CodePipeline - Hands On - Prerequisite
+- Bài: [DVA] CodePipeline - Hands On
+- Bài: [DVA] CodePipeline - Extras
+- Bài: CodePipeline - CloudFormation Integration
+- Bài: CodePipeline - Advanced
+- Bài: CodeBuild - Overview
+- Bài: [DVA] CodeBuild - Hands On Part 1
+- Bài: [DVA] CodeBuild - Hands On Part 2
+- Bài: CodeBuild - Advanced
+- Bài: [DVA] CodeDeploy - Overview
+- Bài: CodeDeploy - EC2 Deep Dive
+- Bài: CodeDeploy - ECS Deep Dive
+- Bài: CodeDeploy - Lambda Deep Dive
+- Bài: CodeDeploy - Rollbacks & Troubleshooting
+- Bài: [DVA] CodeArtifact - Overview
+- Bài: [DVA] CodeArtifact - Upstream Repositories & Domains
+- Bài: [DVA] CodeArtifact - Hands On
+- Bài: EC2 Image Builder
+- Bài: EC2 Image Builder - Extras
+- Bài: [SOA] AWS Amplify
+- Bài: AWS Amplify - Extras
+
+## [Chương 4 – Domain 2: Configuration Management & IaC (Quản lý cấu hình và Infrastructure as Code)](04-config-management-iac.md) — 147 slide
+- Bài: [DVA/SOA] CloudFormation - Overview
+- Bài: [DVA/SOA] CloudFormation - Create Stack - Hands On
+- Bài: [DVA/SOA] CloudFormation - Update & Delete Stack - Hands On
+- Bài: [DVA/SOA] YAML Crash Course
+- Bài: [DVA/SOA] CloudFormation - Resources
+- Bài: [DVA/SOA] CloudFormation - Parameters
+- Bài: [DVA/SOA] CloudFormation - Mappings
+- Bài: [DVA/SOA] CloudFormation - Outputs & Exports
+- Bài: [DVA/SOA] CloudFormation - Conditions
+- Bài: [DVA/SOA] CloudFormation - Intrinsic Functions
+- Bài: [DVA/SOA] CloudFormation - Rollbacks
+- Bài: [DVA/SOA] CloudFormation - Service Role
+- Bài: [DVA/SOA] CloudFormation - Capabilities
+- Bài: [DVA/SOA] CloudFormation - Deletion Policy
+- Bài: [DVA/SOA] CloudFormation - Stack Policy
+- Bài: [DVA/SOA] CloudFormation - Termination Protection
+- Bài: [DVA/SOA] CloudFormation - Custom Resources
+- Bài: CloudFormation - Custom Resources - Hands On
+- Bài: [DVA/SOA] CloudFormation - Dynamic References
+- Bài: [SOA] CloudFormation - User Data
+- Bài: [SOA] CloudFormation - cfn-init
+- Bài: [SOA] CloudFormation - cfn-signal & Wait Condition
+- Bài: [SOA] CloudFormation - cfn-signal Failures
+- Bài: [SOA] CloudFormation - Nested Stacks
+- Bài: [SOA] CloudFormation - Depends On
+- Bài: StackSets - Warning
+- Bài: [SOA] CloudFormation - StackSets
+- Bài: [SOA] CloudFormation - Create StackSets - Hands On
+- Bài: [SOA] CloudFormation - Update StackSets - Hands On
+- Bài: [SOA] CloudFormation - Delete StackSets - Hands On
+- Bài: [SOA] CloudFormation - Troubleshooting
+- Bài: CloudFormation - ChangeSets
+- Bài: CloudFormation - cfn-hup
+- Bài: CloudFormation - Drift
+- Bài: Service Catalog - Overview
+- Bài: Service Catalog - Extras
+- Bài: [SAA/DVA/SOA] Elastic Beanstalk - Overview
+- Bài: [SAA/DVA] Elastic Beanstalk - Hands On
+- Bài: [DVA] Elastic Beanstalk - High Availability Environment
+- Bài: [DVA] Elastic Beanstalk - Deployment Modes
+- Bài: [DVA] Elastic Beanstalk - Deployment Modes Hands On
+- Bài: Elastic Beanstalk - Extras
+- Bài: [DVA] Serverless Application Model (SAM) - Overview
+- Bài: [DVA] Serverless Application Model (SAM) with CodeDeploy
+- Bài: [DVA] Cloud Development Kit (CDK) - Overview
+- Bài: [DVA] Cloud Development Kit (CDK) - Hands On
+- Bài: [DVA] Step Functions - Overview
+- Bài: [DVA] Step Functions - Hands On
+- Bài: [DVA] Step Functions - Invoke Lambda - Hands On
+- Bài: [DVA] AppConfig - Overview
+- Bài: [SOA] Systems Manager (SSM) - Overview
+- Bài: [SOA] Start EC2 Instances with SSM Agent - Hands On
+- Bài: [SOA] AWS Tags & SSM Resource Groups
+- Bài: [SOA] SSM Documents & SSM Run Command
+- Bài: [SOA] SSM Automations
+- Bài: [SAA/DVA/SOA] SSM Parameter Store
+- Bài: [SAA/DVA/SOA] SSM Parameter Store - Hands On
+- Bài: [SOA] SSM Patch Manager and Maintenance Windows
+- Bài: [SOA] SSM Patch Manager and Maintenance Windows - Hands On
+- Bài: [SOA] SSM Session Manager
+- Bài: [SOA] SSM Session Manager - Hands On
+- Bài: [SOA] SSM Cleanup
+- Bài: SSM Default Host Management Configuration (DHMC)
+- Bài: SSM Default Host Management Configuration (DHMC) - Hands On
+- Bài: SSM Hybrid Environments
+- Bài: SSM Hybrid Environments - Hands On
+- Bài: SSM with IoT Greengrass
+- Bài: SSM Automations - Use Cases
+- Bài: SSM Compliance
+- Bài: SSM OpsCenter
+- Bài: SSM Session Manager with VPC Endpoints
+
+## [Chương 5 – Domain 3: Resilient Cloud Solutions (Giải pháp đám mây có khả năng chịu lỗi)](05-resilient-cloud-solutions.md) — 161 slide
+- Bài: [DVA] Lambda - Versions and Aliases
+- Bài: [DVA] Lambda - Versions and Aliases Hands On
+- Bài: [DVA] Lambda - Environment Variables
+- Bài: [DVA] Lambda - Environment Variables Hands On
+- Bài: [SAA/DVA/SOA] Lambda - Concurrency
+- Bài: [SAA/DVA/SOA] Lambda - Concurrency Hands On
+- Bài: [DVA] Lambda - File Systems Mounting
+- Bài: Lambda - Cross-Account File Systems Mounting
+- Bài: [SAA/DVA] API Gateway - Overview
+- Bài: [SAA/DVA] API Gateway - Hands On
+- Bài: [DVA] API Gateway - Stages and Deployment
+- Bài: [DVA] API Gateway - Stages and Deployment Hands On
+- Bài: [DVA] API Gateway - Open API
+- Bài: [DVA] API Gateway - Open API Hands On
+- Bài: [DVA] API Gateway - Caching
+- Bài: [DVA] API Gateway - Canary Deployments
+- Bài: [DVA] API Gateway - Canary Deployments Hands On
+- Bài: [DVA] API Gateway - Monitoring, Logging and Tracing
+- Bài: [SAA/DVA] Amazon ECS - Overview
+- Bài: [SAA/DVA] Amazon ECS - Auto Scaling
+- Bài: [SAA/DVA] Amazon ECS - Solutions Architectures
+- Bài: Amazon ECS - Logging
+- Bài: [SAA/DVA] Amazon ECR - Overview
+- Bài: Amazon ECR - Extras
+- Bài: [SAA/DVA] Amazon EKS - Overview
+- Bài: Amazon EKS - Logging
+- Bài: [SAA/DVA] Amazon Kinesis Data Streams
+- Bài: [SAA/DVA] Amazon Kinesis Data Streams - Hands On
+- Bài: [SAA/DVA] Amazon Data Firehose
+- Bài: [SAA/DVA] Amazon Data Firehose - Hands On
+- Bài: [SAA/DVA] Amazon Managed Service for Apache Flink
+- Bài: [SAA] Amazon Managed Service for Apache Flink - Hands On
+- Bài: [SAA/DVA/SOA] Route 53 - Overview (slide 305–309)
+- Bài: [SAA/DVA/SOA] Route 53 - Routing Policy - Weighted (slide 310)
+- Bài: [SAA/DVA/SOA] Route 53 - Routing Policy - Latency (slide 311)
+- Bài: [SAA/DVA/SOA] Route 53 - Routing Policy - Failover (slide 312)
+- Bài: [SAA/DVA/SOA] RDS Read Replicas vs. Multi-AZ (slide 313–317)
+- Bài: Amazon Aurora - Extras (slide 318–321)
+- Bài: [SAA/DVA/SOA] ElastiCache - Overview (slide 322–325)
+- Bài: [SAA/DVA/SOA] ElastiCache - Hands On (không có slide)
+- Bài: [SOA] ElastiCache - Redis Cluster Modes (slide 326–330)
+- Bài: [SAA] DynamoDB - Overview (slide 331–334)
+- Bài: [SAA] DynamoDB - Hands On (không có slide)
+- Bài: [SAA] DynamoDB - Advanced Features (slide 335–342)
+- Bài: [SAA] AWS DMS - Overview (slide 343–347)
+- Bài: [SAA] AWS DMS - Hands On (không có slide)
+- Bài: AWS DMS - Monitoring (slide 348–350)
+- Bài: [SAA/DVA/SOA] Amazon S3 - Replication (slide 351)
+- Bài: [SAA/DVA/SOA] Amazon S3 - Replication Hands On (slide 352)
+- Bài: AWS Storage Gateway - Overview (slide 353–355)
+- Bài: AWS Storage Gateway - File Gateway Cache Refresh (slide 356–357)
+- Bài: [SAA/DVA/SOA] Auto Scaling Groups - Scaling Policies (slide 358–361)
+- Bài: [SAA/DVA/SOA] Auto Scaling Groups - Scaling Policies Hands On (không có slide)
+- Bài: Auto Scaling Groups - Lifecycle Hooks (slide 362–363)
+- Bài: Auto Scaling Groups - Event Notifications (slide 364–365)
+- Bài: Auto Scaling Groups - Termination Policies (slide 366–367)
+- Bài: Auto Scaling Groups - Warm Pools (slide 368–374)
+- Bài: Application Auto Scaling - Overview (slide 375–377)
+- Bài: [SOA] Elastic Load Balancer - ALB Rules Deep Dive (slide 378–379)
+- Bài: Elastic Load Balancer - Extras (slide 380–381)
+- Bài: [SAA/SOA] NAT Gateway (slide 382–385)
+- Bài: Multi-AZ Architectures (slide 386–387)
+- Bài: Blue-Green Architectures (slide 388–389)
+- Bài: Multi-Region Architectures (slide 390–393)
+- Bài: [SAA] Disaster Recovery in AWS (slide 394–402)
+
+## [Chương 6 – Domain 4: Monitoring and Logging (Giám sát và ghi log)](06-monitoring-logging.md) — 30 slide
+- Bài: [SAA] CloudWatch Metrics
+- Bài: [DVA/SOA] CloudWatch Custom Metrics
+- Bài: CloudWatch Anomaly Detection
+- Bài: [SAA/DVA/SOA] CloudWatch Logs - Overview
+- Bài: [SAA/DVA/SOA] CloudWatch Logs - Hands On
+- Bài: [SAA/DVA/SOA] CloudWatch Logs - Live Tail - Hands On
+- Bài: [DVA] CloudWatch Logs - Metric Filters
+- Bài: [DVA] CloudWatch Logs - Metric Filters Hands On
+- Bài: All Kinds of Logs
+- Bài: [SAA/DVA] CloudWatch Agent & CloudWatch Logs Agent
+- Bài: [SAA/DVA/SOA] CloudWatch Alarms - Overview
+- Bài: [SAA/DVA/SOA] CloudWatch Alarms - Hands On
+- Bài: [DVA/SOA] CloudWatch Synthetics
+- Bài: [SAA/DVA/SOA] Amazon Athena - Overview
+- Bài: [SAA/DVA/SOA] Amazon Athena - Hands On
+
+## [Chương 7 – Domain 5: Incident and Event Response (Phản ứng sự cố và sự kiện)](07-incident-event-response.md) — 32 slide
+- Bài: [SAA/DVA/SOA] EventBridge - Overview
+- Bài: [SAA/DVA/SOA] EventBridge - Hands On
+- Bài: [SOA] EventBridge - Content Filtering Hands On
+- Bài: [SOA] EventBridge - Input Transformation Hands On
+- Bài: [SAA/DVA/SOA] Amazon S3 - Event Notifications
+- Bài: [SAA/DVA/SOA] Amazon S3 - Event Notifications Hands On
+- Bài: Amazon S3 - Object Integrity
+- Bài: [SOA] AWS Health Dashboard - Overview
+- Bài: [SOA] AWS Health Dashboard - Hands On
+- Bài: [SOA] AWS Health Dashboard - Events & Notifications
+- Bài: [SOA] EC2 Instance Status Checks - Overview
+- Bài: [SOA] EC2 Instance Status Checks - Hands On
+- Bài: [SAA/DVA/SOA] CloudTrail - Overview
+- Bài: [SAA/DVA/SOA] CloudTrail - Hands On
+- Bài: [SAA/DVA/SOA] CloudTrail - EventBridge Integration
+- Bài: [DVA] SQS - Dead Letter Queues
+- Bài: [DVA] SQS - Dead Letter Queues - Hands On
+- Bài: SNS - Redrive Policy
+- Bài: AWS X-Ray
+- Bài: [DVA] AWS X-Ray with Beanstalk
+- Bài: [DVA] AWS Distro for OpenTelemetry
+
+## [Chương 8 – Domain 6: Security and Compliance (Bảo mật và tuân thủ)](08-security-compliance.md) — 81 slide
+- Bài: [SAA/SOA] AWS Config - Overview
+- Bài: [SAA/SOA] AWS Config - Hands On
+- Bài: AWS Config - Configurations Recorder and Aggregator
+- Bài: AWS Config - Conformance Packs
+- Bài: AWS Config - Organizational Rules
+- Bài: AWS Organizations - Overview
+- Bài: AWS Organizations - Service Control Policies (SCPs)
+- Bài: AWS Control Tower - Overview
+- Bài: [SOA] AWS Control Tower - Hands On
+- Bài: AWS Control Tower - Landing Zones
+- Bài: AWS Control Tower - Account Factory & Migrating Accounts
+- Bài: Customizations for AWS Control Tower (CfCT)
+- Bài: AWS Control Tower - Config Integration
+- Bài: AWS Control Tower - Account Factory for Terraform
+- Bài: [SAA/SOA] IAM Identity Center - Overview
+- Bài: IAM Identity Center - Extras
+- Bài: AWS Web Application Firewall (AWS WAF)
+- Bài: [SAA] AWS Firewall Manager - Overview
+- Bài: AWS Firewall Manager - Policies
+- Bài: [SAA/SOA] Amazon GuardDuty - Overview
+- Bài: Amazon GuardDuty - Advanced
+- Bài: Amazon GuardDuty - CloudFormation Integration
+- Bài: Amazon Detective
+- Bài: [SAA/SOA] Amazon Inspector - Overview
+- Bài: Amazon Inspector - EC2 Setup
+- Bài: [SOA] EC2 Instance Migration using AMIs
+- Bài: [CCP/SAA/SOA] AWS Trusted Advisor - Overview
+- Bài: AWS Trusted Advisor - Architectures
+- Bài: AWS Secrets Manager
+- Bài: AWS Secrets Manager - Hands On
+
+## [Chương 9 – Other Services (Các dịch vụ khác)](09-other-services.md) — 7 slide
+- Bài: AWS Tag Editor
+- Bài: Amazon QuickSight
+- Bài: [SAA] AWS Glue
